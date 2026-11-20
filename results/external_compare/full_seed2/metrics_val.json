@@ -1,0 +1,60 @@
+{
+  "model": "full_seed2",
+  "split": "val",
+  "dim": 256,
+  "embedding": {
+    "split": "val",
+    "n_samples": 406,
+    "dim": 256,
+    "kind": "chromgraphfm",
+    "run": "full_seed2",
+    "arm": "full",
+    "seed": 2,
+    "step": 20000,
+    "checkpoint_sha256": "2a57db7641c7a269383924c8739f82a6a710bbb93aa1d6138c0694ed7a2e1667",
+    "n_parameters": 7287825,
+    "setting": "hic_free + neutral local strengths (DNA only)",
+    "seconds": 70.3
+  },
+  "probe": {
+    "train_pairs": 311135,
+    "train_samples": 1500,
+    "seed": 1234,
+    "target": "log_oe",
+    "standardize": true,
+    "fit_seconds": 6.4
+  },
+  "metrics": {
+    "n_edges": 84261,
+    "short": {
+      "n": 4009,
+      "pearson": 0.24136778712272644,
+      "spearman": 0.24274873187932167,
+      "mse": 0.0022981290239840746,
+      "auprc": 0.9487766256003017,
+      "positive_rate": 0.9366425542529309
+    },
+    "medium": {
+      "n": 20764,
+      "pearson": 0.21059319376945496,
+      "spearman": 0.22010588266459036,
+      "mse": 0.003168042516335845,
+      "auprc": 0.9841283570247623,
+      "positive_rate": 0.9783760354459642
+    },
+    "long": {
+      "n": 59488,
+      "pearson": 0.1396833211183548,
+      "spearman": 0.14228477393387032,
+      "mse": 0.004654598888009787,
+      "auprc": 0.9885677444914811,
+      "positive_rate": 0.9890398063474987
+    },
+    "overall": {
+      "pearson": 0.25865375995635986,
+      "spearman": 0.2643520828122928,
+      "mse": 0.004176157992333174,
+      "auprc": 0.9878740466761391
+    }
+  }
+}

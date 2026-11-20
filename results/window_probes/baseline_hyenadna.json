@@ -1,0 +1,59 @@
+{
+  "name": "baseline_hyenadna",
+  "neutral_local": false,
+  "n_train": 398847,
+  "n_val": 51439,
+  "metrics": {
+    "insulation": {
+      "n_val": 51334,
+      "metric": "pearson",
+      "value": 0.19337512119780267
+    },
+    "compartment": {
+      "n_val": 51335,
+      "metric": "pearson",
+      "value": 0.6518128824394246
+    },
+    "boundary": {
+      "n_val": 51334,
+      "metric": "auprc",
+      "value": 0.08664885119237266,
+      "positive_rate": 0.03763587400317192
+    },
+    "h3k27ac": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.2887105041245838,
+      "positive_rate": 0.07815081626176834
+    },
+    "h3k4me3": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.42679874399034734,
+      "positive_rate": 0.0638231709599495
+    },
+    "h3k27me3": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.2615256235297791,
+      "positive_rate": 0.04317735508084297
+    },
+    "ctcf": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.2020335647538972,
+      "positive_rate": 0.07933668792247772
+    },
+    "dnase": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.2348519539255785,
+      "positive_rate": 0.07748984545469284
+    },
+    "expression": {
+      "n_val": 4650,
+      "metric": "pearson",
+      "value": 0.567781766478247
+    }
+  }
+}

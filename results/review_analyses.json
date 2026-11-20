@@ -1,0 +1,160 @@
+{
+  "block_bins": 2000,
+  "n_boot": 2000,
+  "primary_family_hic_free": {
+    "ci": 0.9916666666666667,
+    "results": {
+      "insulation:full>b0": {
+        "diff": 0.05229896306991577,
+        "ci": [
+          0.030934066822131474,
+          0.07937948731705546
+        ],
+        "seeds_ahead": "3/3",
+        "n_blocks": 40,
+        "pass": true
+      },
+      "insulation:full>b1": {
+        "diff": 0.036872933308283486,
+        "ci": [
+          0.016949179830650474,
+          0.05929208462023074
+        ],
+        "seeds_ahead": "3/3",
+        "n_blocks": 40,
+        "pass": true
+      },
+      "compartment:full>b0": {
+        "diff": 0.025392671426137287,
+        "ci": [
+          0.01590259340074327,
+          0.03639059720767869
+        ],
+        "seeds_ahead": "3/3",
+        "n_blocks": 40,
+        "pass": true
+      },
+      "compartment:full>b1": {
+        "diff": 0.018717745939890545,
+        "ci": [
+          0.010038549453020096,
+          0.02822644478744931
+        ],
+        "seeds_ahead": "3/3",
+        "n_blocks": 40,
+        "pass": true
+      },
+      "boundary:full>b0": {
+        "diff": 0.01316269648506622,
+        "ci": [
+          0.002387565238088668,
+          0.02502579044557257
+        ],
+        "seeds_ahead": "3/3",
+        "n_blocks": 40,
+        "pass": true
+      },
+      "boundary:full>b1": {
+        "diff": 0.01974102865000449,
+        "ci": [
+          0.007277939909023749,
+          0.0314669351984402
+        ],
+        "seeds_ahead": "3/3",
+        "n_blocks": 40,
+        "pass": true
+      }
+    },
+    "all_pass": true
+  },
+  "primary_family_sequence_only": {
+    "ci": 0.9916666666666667,
+    "results": {
+      "insulation:full>b0": {
+        "diff": 0.045749674240748085,
+        "ci": [
+          0.024253347992069182,
+          0.06946308518656427
+        ],
+        "seeds_ahead": "3/3",
+        "n_blocks": 40,
+        "pass": true
+      },
+      "insulation:full>b1": {
+        "diff": 0.0323214183251063,
+        "ci": [
+          0.012786552227205683,
+          0.05137808618860113
+        ],
+        "seeds_ahead": "3/3",
+        "n_blocks": 40,
+        "pass": true
+      },
+      "compartment:full>b0": {
+        "diff": 0.02326051394144694,
+        "ci": [
+          0.014341866142219967,
+          0.03345273724860616
+        ],
+        "seeds_ahead": "3/3",
+        "n_blocks": 40,
+        "pass": true
+      },
+      "compartment:full>b1": {
+        "diff": 0.016488154729207356,
+        "ci": [
+          0.007926309274302584,
+          0.025664544105529794
+        ],
+        "seeds_ahead": "2/3",
+        "n_blocks": 40,
+        "pass": true
+      },
+      "boundary:full>b0": {
+        "diff": 0.008953759429774222,
+        "ci": [
+          -0.0003527022262880686,
+          0.018804349515314036
+        ],
+        "seeds_ahead": "3/3",
+        "n_blocks": 40,
+        "pass": false
+      },
+      "boundary:full>b1": {
+        "diff": 0.011212652219303704,
+        "ci": [
+          0.00017483768911055733,
+          0.020684153822508274
+        ],
+        "seeds_ahead": "3/3",
+        "n_blocks": 40,
+        "pass": true
+      }
+    },
+    "all_pass": false
+  },
+  "k562_conservation": {
+    "k562_insulation": {
+      "gm12878_k562_label_r": 0.6802782416343689,
+      "n_differential_bins": 9041,
+      "score_on_differential_bins": {
+        "full": 0.5893832246462504,
+        "b0": 0.597575823465983,
+        "b1": 0.577379047870636
+      },
+      "full_minus_b0": -0.008192598819732666,
+      "full_minus_b1": 0.012004176775614384
+    },
+    "k562_compartment": {
+      "gm12878_k562_label_r": 0.7840743064880371,
+      "n_differential_bins": 11113,
+      "score_on_differential_bins": {
+        "full": 0.30010973413785297,
+        "b0": 0.3208789527416229,
+        "b1": 0.31579136848449707
+      },
+      "full_minus_b0": -0.020769218603769957,
+      "full_minus_b1": -0.015681634346644102
+    }
+  }
+}

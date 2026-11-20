@@ -1,0 +1,59 @@
+{
+  "name": "b1_random_graph_seed1_neutral",
+  "neutral_local": true,
+  "n_train": 398847,
+  "n_val": 51439,
+  "metrics": {
+    "insulation": {
+      "n_val": 51334,
+      "metric": "pearson",
+      "value": 0.2524112841148996
+    },
+    "compartment": {
+      "n_val": 51335,
+      "metric": "pearson",
+      "value": 0.7803641596260043
+    },
+    "boundary": {
+      "n_val": 51334,
+      "metric": "auprc",
+      "value": 0.12064236061596852,
+      "positive_rate": 0.03763587400317192
+    },
+    "h3k27ac": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.3750084883740358,
+      "positive_rate": 0.07815081626176834
+    },
+    "h3k4me3": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.5279212096400022,
+      "positive_rate": 0.0638231709599495
+    },
+    "h3k27me3": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.27572936879124094,
+      "positive_rate": 0.04317735508084297
+    },
+    "ctcf": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.2021181269134025,
+      "positive_rate": 0.07933668792247772
+    },
+    "dnase": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.274438797192365,
+      "positive_rate": 0.07748984545469284
+    },
+    "expression": {
+      "n_val": 4650,
+      "metric": "pearson",
+      "value": 0.6316898799815356
+    }
+  }
+}

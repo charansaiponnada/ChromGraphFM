@@ -1,0 +1,104 @@
+{
+  "b0_dna_only": {
+    "arm": "b0_dna_only",
+    "split": "val",
+    "n_seeds": 4,
+    "contact_r_long_hic_free_mean": -0.011974985245615244,
+    "contact_r_long_hic_free_std": 0.04258742745090752,
+    "runs": [
+      "b0_dna_only_seed0",
+      "b0_dna_only_seed1",
+      "b0_dna_only_seed2",
+      "b0_dna_only_seed3"
+    ]
+  },
+  "b1_random_graph": {
+    "arm": "b1_random_graph",
+    "split": "val",
+    "n_seeds": 4,
+    "contact_r_long_hic_free_mean": 0.16030976921319962,
+    "contact_r_long_hic_free_std": 0.02515548607810701,
+    "runs": [
+      "b1_random_graph_seed0",
+      "b1_random_graph_seed1",
+      "b1_random_graph_seed2",
+      "b1_random_graph_seed3"
+    ]
+  },
+  "b2_distance_only": {
+    "arm": "b2_distance_only",
+    "split": "val",
+    "n_seeds": 1,
+    "contact_r_long_hic_free_mean": 0.18442431092262268,
+    "contact_r_long_hic_free_std": null,
+    "runs": [
+      "b2_distance_only_seed0"
+    ]
+  },
+  "b3_shuffled_hic": {
+    "arm": "b3_shuffled_hic",
+    "split": "val",
+    "n_seeds": 4,
+    "contact_r_long_hic_free_mean": 0.1950146108865738,
+    "contact_r_long_hic_free_std": 0.009945251117184015,
+    "runs": [
+      "b3_shuffled_hic_seed0",
+      "b3_shuffled_hic_seed1",
+      "b3_shuffled_hic_seed2",
+      "b3_shuffled_hic_seed3"
+    ]
+  },
+  "b3_shuffled_hic_v2": {
+    "arm": "b3_shuffled_hic",
+    "split": "val",
+    "n_seeds": 1,
+    "contact_r_long_hic_free_mean": 0.18388472497463226,
+    "contact_r_long_hic_free_std": null,
+    "runs": [
+      "b3_shuffled_hic_v2_seed0"
+    ]
+  },
+  "b4_late_fusion": {
+    "arm": "b4_late_fusion",
+    "split": "val",
+    "n_seeds": 1,
+    "contact_r_long_hic_free_mean": 0.19529668986797333,
+    "contact_r_long_hic_free_std": null,
+    "runs": [
+      "b4_late_fusion_seed0"
+    ]
+  },
+  "b5_contrastive_only": {
+    "arm": "b5_contrastive_only",
+    "split": "val",
+    "n_seeds": 1,
+    "contact_r_long_hic_free_mean": 0.017184114083647728,
+    "contact_r_long_hic_free_std": null,
+    "runs": [
+      "b5_contrastive_only_seed0"
+    ]
+  },
+  "full": {
+    "arm": "full",
+    "split": "val",
+    "n_seeds": 4,
+    "contact_r_long_hic_free_mean": 0.2010764218866825,
+    "contact_r_long_hic_free_std": 0.007836166379252971,
+    "runs": [
+      "full_seed0",
+      "full_seed1",
+      "full_seed2",
+      "full_seed3"
+    ]
+  },
+  "full_v2": {
+    "arm": "full",
+    "split": "val",
+    "n_seeds": 1,
+    "contact_r_long_hic_free_mean": 0.16529330611228943,
+    "contact_r_long_hic_free_std": null,
+    "runs": [
+      "full_v2_seed0"
+    ]
+  }
+}

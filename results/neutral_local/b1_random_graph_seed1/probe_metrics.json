@@ -1,0 +1,49 @@
+{
+  "run": "b1_random_graph_seed1",
+  "arm": "b1_random_graph",
+  "seed": 1,
+  "step": 20000,
+  "probe": {
+    "train_pairs": 311135,
+    "max_train_samples": 1500,
+    "epochs": 20,
+    "seed": 1234,
+    "target": "log_oe",
+    "setting": "hic_free"
+  },
+  "settings": {
+    "val/probe_hic_free": {
+      "n_edges": 84261,
+      "short": {
+        "n": 4009,
+        "pearson": 0.2720309793949127,
+        "spearman": 0.26475468516950246,
+        "mse": 0.002116541378200054,
+        "auprc": 0.9585655539670109,
+        "positive_rate": 0.9366425542529309
+      },
+      "medium": {
+        "n": 20764,
+        "pearson": 0.24603107571601868,
+        "spearman": 0.23686709695549854,
+        "mse": 0.0030170169193297625,
+        "auprc": 0.985268308186186,
+        "positive_rate": 0.9783760354459642
+      },
+      "long": {
+        "n": 59488,
+        "pearson": 0.14280085265636444,
+        "spearman": 0.15385638535976562,
+        "mse": 0.004462309181690216,
+        "auprc": 0.9892125900560206,
+        "positive_rate": 0.9890398063474987
+      },
+      "overall": {
+        "pearson": 0.28510478138923645,
+        "spearman": 0.2907642054862172,
+        "mse": 0.003994545433670282,
+        "auprc": 0.9887718181595277
+      }
+    }
+  }
+}

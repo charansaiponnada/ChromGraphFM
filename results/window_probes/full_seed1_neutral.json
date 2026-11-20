@@ -1,0 +1,59 @@
+{
+  "name": "full_seed1_neutral",
+  "neutral_local": true,
+  "n_train": 398847,
+  "n_val": 51439,
+  "metrics": {
+    "insulation": {
+      "n_val": 51334,
+      "metric": "pearson",
+      "value": 0.2887365620119532
+    },
+    "compartment": {
+      "n_val": 51335,
+      "metric": "pearson",
+      "value": 0.778356439549643
+    },
+    "boundary": {
+      "n_val": 51334,
+      "metric": "auprc",
+      "value": 0.1264608333264135,
+      "positive_rate": 0.03763587400317192
+    },
+    "h3k27ac": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.3471111842640671,
+      "positive_rate": 0.07815081626176834
+    },
+    "h3k4me3": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.4801272712512844,
+      "positive_rate": 0.0638231709599495
+    },
+    "h3k27me3": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.2562549710673359,
+      "positive_rate": 0.04317735508084297
+    },
+    "ctcf": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.1982733975011675,
+      "positive_rate": 0.07933668792247772
+    },
+    "dnase": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.2557301556966579,
+      "positive_rate": 0.07748984545469284
+    },
+    "expression": {
+      "n_val": 4650,
+      "metric": "pearson",
+      "value": 0.605594455670468
+    }
+  }
+}

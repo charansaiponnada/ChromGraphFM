@@ -1,0 +1,59 @@
+{
+  "name": "baseline_caduceus",
+  "neutral_local": false,
+  "n_train": 398847,
+  "n_val": 51439,
+  "metrics": {
+    "insulation": {
+      "n_val": 51334,
+      "metric": "pearson",
+      "value": 0.269126458027917
+    },
+    "compartment": {
+      "n_val": 51335,
+      "metric": "pearson",
+      "value": 0.7842085087737876
+    },
+    "boundary": {
+      "n_val": 51334,
+      "metric": "auprc",
+      "value": 0.11864909372128173,
+      "positive_rate": 0.03763587400317192
+    },
+    "h3k27ac": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.4105904288999562,
+      "positive_rate": 0.07815081626176834
+    },
+    "h3k4me3": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.5717125799155889,
+      "positive_rate": 0.0638231709599495
+    },
+    "h3k27me3": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.3133502646324891,
+      "positive_rate": 0.04317735508084297
+    },
+    "ctcf": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.2205738780198939,
+      "positive_rate": 0.07933668792247772
+    },
+    "dnase": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.30865214287887865,
+      "positive_rate": 0.07748984545469284
+    },
+    "expression": {
+      "n_val": 4650,
+      "metric": "pearson",
+      "value": 0.6826244484071811
+    }
+  }
+}

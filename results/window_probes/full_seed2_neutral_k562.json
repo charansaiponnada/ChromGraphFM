@@ -1,0 +1,24 @@
+{
+  "name": "full_seed2_neutral_k562",
+  "neutral_local": true,
+  "n_train": 398847,
+  "n_val": 51439,
+  "metrics": {
+    "k562_insulation": {
+      "n_val": 51060,
+      "metric": "pearson",
+      "value": 0.46861812742702397
+    },
+    "k562_compartment": {
+      "n_val": 51432,
+      "metric": "pearson",
+      "value": 0.7983534763029956
+    },
+    "k562_boundary": {
+      "n_val": 51060,
+      "metric": "auprc",
+      "value": 0.10723721370911328,
+      "positive_rate": 0.04737563803792
+    }
+  }
+}

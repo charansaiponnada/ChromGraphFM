@@ -1,0 +1,55 @@
+{
+  "model": "distance",
+  "split": "val",
+  "dim": 1,
+  "embedding": {
+    "split": "val",
+    "n_samples": 406,
+    "dim": 1,
+    "kind": "distance",
+    "n_parameters": 0,
+    "setting": "separation only",
+    "seconds": 0.5
+  },
+  "probe": {
+    "train_pairs": 311135,
+    "train_samples": 1500,
+    "seed": 1234,
+    "target": "log_oe",
+    "standardize": true,
+    "fit_seconds": 2.8
+  },
+  "metrics": {
+    "n_edges": 84261,
+    "short": {
+      "n": 4009,
+      "pearson": 0.11617881804704666,
+      "spearman": 0.12213554322163786,
+      "mse": 0.002080512000247836,
+      "auprc": 0.939269683178749,
+      "positive_rate": 0.9366425542529309
+    },
+    "medium": {
+      "n": 20764,
+      "pearson": 0.18843494355678558,
+      "spearman": 0.18111088962034808,
+      "mse": 0.0029456852935254574,
+      "auprc": 0.9845418218296509,
+      "positive_rate": 0.9783760354459642
+    },
+    "long": {
+      "n": 59488,
+      "pearson": 0.11943124979734421,
+      "spearman": 0.12222419165143818,
+      "mse": 0.0042530144564807415,
+      "auprc": 0.9859025594706048,
+      "positive_rate": 0.9890398063474987
+    },
+    "overall": {
+      "pearson": 0.29600897431373596,
+      "spearman": 0.28092758868125456,
+      "mse": 0.003827492007985711,
+      "auprc": 0.9864336659832782
+    }
+  }
+}

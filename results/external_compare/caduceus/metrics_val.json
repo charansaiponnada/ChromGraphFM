@@ -1,0 +1,68 @@
+{
+  "model": "caduceus",
+  "split": "val",
+  "dim": 256,
+  "embedding": {
+    "split": "val",
+    "n_samples": 406,
+    "dim": 256,
+    "kind": "caduceus",
+    "python": "/home/jupyter-238w1a5447/.venvs/caduceus/bin/python",
+    "setting": "last hidden state, RC-invariant, 130 kb chunks, window mean",
+    "model": "kuleshov-group/caduceus-ps_seqlen-131k_d_model-256_n_layer-16",
+    "revision": "d89eeb853136ea64da7feb3d0c8e909771b17ae6",
+    "n_parameters": 7725312,
+    "chunk_windows": 26,
+    "stride_windows": 13,
+    "dtype": "float32",
+    "torch": "2.5.1+cu124",
+    "mamba_ssm": "2.2.6.post3",
+    "seconds": 1257.0,
+    "gpu_seconds": 2496.0,
+    "gpus": [
+      "0",
+      "1"
+    ]
+  },
+  "probe": {
+    "train_pairs": 311135,
+    "train_samples": 1500,
+    "seed": 1234,
+    "target": "log_oe",
+    "standardize": true,
+    "fit_seconds": 5.2
+  },
+  "metrics": {
+    "n_edges": 84261,
+    "short": {
+      "n": 4009,
+      "pearson": 0.33802109956741333,
+      "spearman": 0.3268127589698307,
+      "mse": 0.0019383039325475693,
+      "auprc": 0.9603499469131415,
+      "positive_rate": 0.9366425542529309
+    },
+    "medium": {
+      "n": 20764,
+      "pearson": 0.2802009880542755,
+      "spearman": 0.28423332801114193,
+      "mse": 0.0028240596875548363,
+      "auprc": 0.9854330709260312,
+      "positive_rate": 0.9783760354459642
+    },
+    "long": {
+      "n": 59488,
+      "pearson": 0.18081192672252655,
+      "spearman": 0.1839099055743063,
+      "mse": 0.004166973289102316,
+      "auprc": 0.9889083035832068,
+      "positive_rate": 0.9890398063474987
+    },
+    "overall": {
+      "pearson": 0.32602715492248535,
+      "spearman": 0.32123656611361856,
+      "mse": 0.0037300093099474907,
+      "auprc": 0.9886441285485964
+    }
+  }
+}

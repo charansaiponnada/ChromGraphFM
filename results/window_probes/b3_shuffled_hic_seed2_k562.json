@@ -1,0 +1,24 @@
+{
+  "name": "b3_shuffled_hic_seed2_k562",
+  "neutral_local": false,
+  "n_train": 398847,
+  "n_val": 51439,
+  "metrics": {
+    "k562_insulation": {
+      "n_val": 51060,
+      "metric": "pearson",
+      "value": 0.4627995862385923
+    },
+    "k562_compartment": {
+      "n_val": 51432,
+      "metric": "pearson",
+      "value": 0.7958022009166144
+    },
+    "k562_boundary": {
+      "n_val": 51060,
+      "metric": "auprc",
+      "value": 0.10012330843990479,
+      "positive_rate": 0.04737563803792
+    }
+  }
+}

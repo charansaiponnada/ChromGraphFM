@@ -1,0 +1,19 @@
+{
+  "name": "b1_random_graph_seed2_indep",
+  "neutral_local": false,
+  "n_train": 398847,
+  "n_val": 51439,
+  "metrics": {
+    "repli_timing": {
+      "n_val": 51439,
+      "metric": "pearson",
+      "value": 0.6990899250084317
+    },
+    "chiapet_anchor": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.06718616406537353,
+      "positive_rate": 0.03190186619758606
+    }
+  }
+}

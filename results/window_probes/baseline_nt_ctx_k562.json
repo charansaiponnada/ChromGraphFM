@@ -1,0 +1,24 @@
+{
+  "name": "baseline_nt_ctx",
+  "neutral_local": false,
+  "n_train": 398847,
+  "n_val": 51439,
+  "metrics": {
+    "k562_insulation": {
+      "n_val": 51060,
+      "metric": "pearson",
+      "value": 0.4944739871874585
+    },
+    "k562_compartment": {
+      "n_val": 51432,
+      "metric": "pearson",
+      "value": 0.8040659752635987
+    },
+    "k562_boundary": {
+      "n_val": 51060,
+      "metric": "auprc",
+      "value": 0.08130552648789352,
+      "positive_rate": 0.04737563803792
+    }
+  }
+}

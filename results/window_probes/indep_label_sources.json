@@ -1,0 +1,103 @@
+{
+  "repli_seq": [
+    "4DNFIIMJQ8NT",
+    "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/d8086029-7118-4374-bf8f-43a4d4e9d266/4DNFIIMJQ8NT.bedGraph.gz"
+  ],
+  "chiapet": [
+    "4DNFI9SL1WSF",
+    "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/ab8c3eaa-27ed-4700-aaad-cc52c0163021/4DNFI9SL1WSF.bedpe.gz"
+  ],
+  "min_span": 25000,
+  "min_pet": 2,
+  "summary": {
+    "chiapet_interactions_used": 9297,
+    "chr1": {
+      "repli_finite": 1.0,
+      "anchor_rate": 0.03382069244980812
+    },
+    "chr2": {
+      "repli_finite": 1.0,
+      "anchor_rate": 0.026652077212929726
+    },
+    "chr4": {
+      "repli_finite": 1.0,
+      "anchor_rate": 0.019004810601472855
+    },
+    "chr5": {
+      "repli_finite": 1.0,
+      "anchor_rate": 0.023465903475880623
+    },
+    "chr6": {
+      "repli_finite": 1.0,
+      "anchor_rate": 0.02976991981267929
+    },
+    "chr7": {
+      "repli_finite": 1.0,
+      "anchor_rate": 0.02726702205836773
+    },
+    "chr8": {
+      "repli_finite": 1.0,
+      "anchor_rate": 0.024906985461711884
+    },
+    "chr9": {
+      "repli_finite": 1.0,
+      "anchor_rate": 0.022508038207888603
+    },
+    "chr12": {
+      "repli_finite": 1.0,
+      "anchor_rate": 0.032675571739673615
+    },
+    "chr14": {
+      "repli_finite": 1.0,
+      "anchor_rate": 0.023775048553943634
+    },
+    "chr15": {
+      "repli_finite": 1.0,
+      "anchor_rate": 0.026618951931595802
+    },
+    "chr16": {
+      "repli_finite": 1.0,
+      "anchor_rate": 0.028171353042125702
+    },
+    "chr18": {
+      "repli_finite": 1.0,
+      "anchor_rate": 0.0213374812155962
+    },
+    "chr19": {
+      "repli_finite": 1.0,
+      "anchor_rate": 0.04068577289581299
+    },
+    "chr20": {
+      "repli_finite": 1.0,
+      "anchor_rate": 0.03390488028526306
+    },
+    "chr21": {
+      "repli_finite": 1.0,
+      "anchor_rate": 0.016056519001722336
+    },
+    "chr22": {
+      "repli_finite": 1.0,
+      "anchor_rate": 0.024891775101423264
+    },
+    "chr10": {
+      "repli_finite": 1.0,
+      "anchor_rate": 0.029147982597351074
+    },
+    "chr11": {
+      "repli_finite": 1.0,
+      "anchor_rate": 0.03194166719913483
+    },
+    "chr3": {
+      "repli_finite": 1.0,
+      "anchor_rate": 0.026853252202272415
+    },
+    "chr13": {
+      "repli_finite": 1.0,
+      "anchor_rate": 0.017531586810946465
+    },
+    "chr17": {
+      "repli_finite": 1.0,
+      "anchor_rate": 0.0441988967359066
+    }
+  }
+}

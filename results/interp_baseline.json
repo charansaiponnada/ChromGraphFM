@@ -1,0 +1,14 @@
+{
+  "val": {
+    "radius": 2,
+    "n_targets": 59488,
+    "fraction_with_neighbour_edge": 0.9721456428187197,
+    "pearson_long": 0.7859947131857988
+  },
+  "test": {
+    "radius": 2,
+    "n_targets": 85187,
+    "fraction_with_neighbour_edge": 0.9725544977520044,
+    "pearson_long": 0.7566770151072191
+  }
+}

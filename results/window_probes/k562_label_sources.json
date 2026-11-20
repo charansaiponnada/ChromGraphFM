@@ -1,0 +1,148 @@
+{
+  "insulation": {
+    "accession": "4DNFIXU7QLG6",
+    "url": "https://data.4dnucleome.org/files-processed/4DNFIXU7QLG6/@@download/4DNFIXU7QLG6.bw"
+  },
+  "compartments": {
+    "accession": "4DNFIWUAO2QI",
+    "url": "https://data.4dnucleome.org/files-processed/4DNFIWUAO2QI/@@download/4DNFIWUAO2QI.bw"
+  },
+  "boundaries": {
+    "accession": "4DNFI4EFYN3Q",
+    "url": "https://data.4dnucleome.org/files-processed/4DNFI4EFYN3Q/@@download/4DNFI4EFYN3Q.bed.gz"
+  },
+  "summary": {
+    "chr1": {
+      "k562_insulation": 0.019493302330374718,
+      "k562_compartment": 0.16676288843154907,
+      "k562_boundary": 0.05044320598244667,
+      "finite_ins": 0.8790970437017995
+    },
+    "chr2": {
+      "k562_insulation": 0.019587542861700058,
+      "k562_compartment": 0.13534969091415405,
+      "k562_boundary": 0.04367203265428543,
+      "finite_ins": 0.9681248580689115
+    },
+    "chr4": {
+      "k562_insulation": 0.015895146876573563,
+      "k562_compartment": 0.11894726008176804,
+      "k562_boundary": 0.04004398733377457,
+      "finite_ins": 0.9800488920432142
+    },
+    "chr5": {
+      "k562_insulation": 0.01581868901848793,
+      "k562_compartment": 0.10878113657236099,
+      "k562_boundary": 0.0396181121468544,
+      "finite_ins": 0.963534207337226
+    },
+    "chr6": {
+      "k562_insulation": 0.009399556554853916,
+      "k562_compartment": 0.07657454907894135,
+      "k562_boundary": 0.043662771582603455,
+      "finite_ins": 0.9794801241145132
+    },
+    "chr7": {
+      "k562_insulation": 0.009896520525217056,
+      "k562_compartment": 0.08778306841850281,
+      "k562_boundary": 0.04435204342007637,
+      "finite_ins": 0.9508315029808597
+    },
+    "chr8": {
+      "k562_insulation": 0.020997684448957443,
+      "k562_compartment": 0.04922400787472725,
+      "k562_boundary": 0.043343544006347656,
+      "finite_ins": 0.9672729778145239
+    },
+    "chr9": {
+      "k562_insulation": 0.01887306198477745,
+      "k562_compartment": -0.0011345655657351017,
+      "k562_boundary": 0.04918687045574188,
+      "finite_ins": 0.7242313667401279
+    },
+    "chr12": {
+      "k562_insulation": 0.02739408239722252,
+      "k562_compartment": 0.060008704662323,
+      "k562_boundary": 0.04649907350540161,
+      "finite_ins": 0.9729891956782714
+    },
+    "chr14": {
+      "k562_insulation": 0.02873891405761242,
+      "k562_compartment": 0.014369518496096134,
+      "k562_boundary": 0.04884082078933716,
+      "finite_ins": 0.8119482460647391
+    },
+    "chr15": {
+      "k562_insulation": 0.0060154530219733715,
+      "k562_compartment": -0.07533541321754456,
+      "k562_boundary": 0.05213114619255066,
+      "finite_ins": 0.7475856659640179
+    },
+    "chr16": {
+      "k562_insulation": 0.03355401009321213,
+      "k562_compartment": 0.000830408011097461,
+      "k562_boundary": 0.0513644739985466,
+      "finite_ins": 0.8092207217179544
+    },
+    "chr18": {
+      "k562_insulation": 0.013848872855305672,
+      "k562_compartment": 0.0063936663791537285,
+      "k562_boundary": 0.040541451424360275,
+      "finite_ins": 0.9237325038880249
+    },
+    "chr19": {
+      "k562_insulation": -0.004072819836437702,
+      "k562_compartment": 0.05224258825182915,
+      "k562_boundary": 0.06633636355400085,
+      "finite_ins": 0.9296315250767656
+    },
+    "chr20": {
+      "k562_insulation": 0.030001945793628693,
+      "k562_compartment": -0.011693115346133709,
+      "k562_boundary": 0.052419353276491165,
+      "finite_ins": 0.9235782450151292
+    },
+    "chr21": {
+      "k562_insulation": 0.005970097612589598,
+      "k562_compartment": -0.2771230638027191,
+      "k562_boundary": 0.04323570430278778,
+      "finite_ins": 0.6907514450867052
+    },
+    "chr22": {
+      "k562_insulation": -0.03263778239488602,
+      "k562_compartment": 0.3312967121601105,
+      "k562_boundary": 0.062169112265110016,
+      "finite_ins": 0.6504329004329005
+    },
+    "chr10": {
+      "k562_insulation": 0.006755485665053129,
+      "k562_compartment": 0.07509686797857285,
+      "k562_boundary": 0.04729834198951721,
+      "finite_ins": 0.9654708520179373
+    },
+    "chr11": {
+      "k562_insulation": 0.04179086908698082,
+      "k562_compartment": 0.02878716215491295,
+      "k562_boundary": 0.047332920134067535,
+      "finite_ins": 0.9547708934784218
+    },
+    "chr3": {
+      "k562_insulation": 0.02991124428808689,
+      "k562_compartment": 0.1481718271970749,
+      "k562_boundary": 0.04463230445981026,
+      "finite_ins": 0.981290973272819
+    },
+    "chr13": {
+      "k562_insulation": 0.0034125412348657846,
+      "k562_compartment": 0.12391836941242218,
+      "k562_boundary": 0.042026542127132416,
+      "finite_ins": 0.8301490840729244
+    },
+    "chr17": {
+      "k562_insulation": -0.0019582442473620176,
+      "k562_compartment": 0.16582657396793365,
+      "k562_boundary": 0.06082596629858017,
+      "finite_ins": 0.910281047321643
+    }
+  }
+}

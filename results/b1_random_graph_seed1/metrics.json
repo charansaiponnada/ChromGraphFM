@@ -1,0 +1,144 @@
+{
+  "run": "b1_random_graph_seed1",
+  "arm": "b1_random_graph",
+  "seed": 1,
+  "step": 20000,
+  "cell_lines": [
+    "GM12878"
+  ],
+  "settings": {
+    "val/hic_free": {
+      "n_edges": 84261,
+      "short": {
+        "n": 4009,
+        "pearson": 0.27401477098464966,
+        "spearman": 0.26136470801434153,
+        "mse": 0.001983435358852148,
+        "auprc": 0.9640369721367384,
+        "positive_rate": 0.9366425542529309
+      },
+      "medium": {
+        "n": 20764,
+        "pearson": 0.259285032749176,
+        "spearman": 0.2623273424360189,
+        "mse": 0.0029058686923235655,
+        "auprc": 0.9865648996275632,
+        "positive_rate": 0.9783760354459642
+      },
+      "long": {
+        "n": 59488,
+        "pearson": 0.18657225370407104,
+        "spearman": 0.20739605571806555,
+        "mse": 0.004197957459837198,
+        "auprc": 0.9905237400436682,
+        "positive_rate": 0.9890398063474987
+      },
+      "overall": {
+        "pearson": 0.3211991488933563,
+        "spearman": 0.3308341762447263,
+        "mse": 0.0037741914857178926,
+        "auprc": 0.9898960133558887
+      }
+    },
+    "val/with_hic": {
+      "n_edges": 84261,
+      "short": {
+        "n": 4009,
+        "pearson": 0.3274906575679779,
+        "spearman": 0.32361051328568985,
+        "mse": 0.0018864129669964314,
+        "auprc": 0.9690872106856636,
+        "positive_rate": 0.9366425542529309
+      },
+      "medium": {
+        "n": 20764,
+        "pearson": 0.3161519467830658,
+        "spearman": 0.31825102323924387,
+        "mse": 0.0027497822884470224,
+        "auprc": 0.9888189492863912,
+        "positive_rate": 0.9783760354459642
+      },
+      "long": {
+        "n": 59488,
+        "pearson": 0.22308732569217682,
+        "spearman": 0.2352051647019129,
+        "mse": 0.0041313450783491135,
+        "auprc": 0.9929619829043297,
+        "positive_rate": 0.9890398063474987
+      },
+      "overall": {
+        "pearson": 0.346538245677948,
+        "spearman": 0.3533235459863634,
+        "mse": 0.003684083931148052,
+        "auprc": 0.9920533767062663
+      }
+    },
+    "test/hic_free": {
+      "n_edges": 118964,
+      "short": {
+        "n": 5213,
+        "pearson": 0.286357581615448,
+        "spearman": 0.2988903401644052,
+        "mse": 0.0019210202153772116,
+        "auprc": 0.9595433562080488,
+        "positive_rate": 0.9342029541530789
+      },
+      "medium": {
+        "n": 28564,
+        "pearson": 0.282777339220047,
+        "spearman": 0.2790051469850738,
+        "mse": 0.0027761051896959543,
+        "auprc": 0.9876745877212705,
+        "positive_rate": 0.9760887830836017
+      },
+      "long": {
+        "n": 85187,
+        "pearson": 0.16455577313899994,
+        "spearman": 0.17726703730675675,
+        "mse": 0.003967542201280594,
+        "auprc": 0.9898722127774536,
+        "positive_rate": 0.9884254639792457
+      },
+      "overall": {
+        "pearson": 0.32054856419563293,
+        "spearman": 0.32230242729073066,
+        "mse": 0.003591791493818164,
+        "auprc": 0.9894975786596762
+      }
+    },
+    "test/with_hic": {
+      "n_edges": 118964,
+      "short": {
+        "n": 5213,
+        "pearson": 0.32484909892082214,
+        "spearman": 0.35132779997052715,
+        "mse": 0.001856854185461998,
+        "auprc": 0.9595519477681334,
+        "positive_rate": 0.9342029541530789
+      },
+      "medium": {
+        "n": 28564,
+        "pearson": 0.30828481912612915,
+        "spearman": 0.3108148154782315,
+        "mse": 0.002703453181311488,
+        "auprc": 0.9877614693454587,
+        "positive_rate": 0.9760887830836017
+      },
+      "long": {
+        "n": 85187,
+        "pearson": 0.21032176911830902,
+        "spearman": 0.21789729182023515,
+        "mse": 0.003873269073665142,
+        "auprc": 0.9917252478281535,
+        "positive_rate": 0.9884254639792457
+      },
+      "overall": {
+        "pearson": 0.34572261571884155,
+        "spearman": 0.348236577106068,
+        "mse": 0.0035040301736444235,
+        "auprc": 0.9909753965998214
+      }
+    }
+  },
+  "note": "hic_free is the headline setting: every arm runs on sequence alone, so the only difference between them is what shaped their weights during pretraining. with_hic is an upper bound measured with privileged input and must not be compared against a sequence-only baseline."
+}

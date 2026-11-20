@@ -1,0 +1,19 @@
+{
+  "name": "baseline_gc_indep",
+  "neutral_local": false,
+  "n_train": 398847,
+  "n_val": 51439,
+  "metrics": {
+    "repli_timing": {
+      "n_val": 51439,
+      "metric": "pearson",
+      "value": 0.5588984777444458
+    },
+    "chiapet_anchor": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.05450199327720485,
+      "positive_rate": 0.03190186619758606
+    }
+  }
+}

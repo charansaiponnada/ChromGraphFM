@@ -1,0 +1,9 @@
+{
+  "commit": "a4c9374f810c8e32b55621b099cc39e410e1b7f2",
+  "code_dirty": false,
+  "arm": "b5_contrastive_only",
+  "seed": 0,
+  "control_seed": 20260815,
+  "device": "cuda",
+  "started": "2026-10-16T09:10:42"
+}

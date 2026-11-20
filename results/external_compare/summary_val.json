@@ -1,0 +1,453 @@
+{
+  "split": "val",
+  "models": [
+    "full_seed1",
+    "full_seed2",
+    "full_seed3",
+    "b0_dna_only_seed1",
+    "b0_dna_only_seed2",
+    "b0_dna_only_seed3",
+    "caduceus",
+    "evo2hic",
+    "distance"
+  ],
+  "embed_seconds": {
+    "train": {},
+    "val": {}
+  },
+  "metrics": {
+    "full_seed1": {
+      "n_edges": 84261,
+      "short": {
+        "n": 4009,
+        "pearson": 0.2502971589565277,
+        "spearman": 0.2624223345889626,
+        "mse": 0.0022106743417680264,
+        "auprc": 0.9515378125129899,
+        "positive_rate": 0.9366425542529309
+      },
+      "medium": {
+        "n": 20764,
+        "pearson": 0.25391486287117004,
+        "spearman": 0.2597720115989516,
+        "mse": 0.0029754838906228542,
+        "auprc": 0.9854353223201567,
+        "positive_rate": 0.9783760354459642
+      },
+      "long": {
+        "n": 59488,
+        "pearson": 0.14356081187725067,
+        "spearman": 0.16033013093654813,
+        "mse": 0.004478651098906994,
+        "auprc": 0.9876172771996841,
+        "positive_rate": 0.9890398063474987
+      },
+      "overall": {
+        "pearson": 0.2796325385570526,
+        "spearman": 0.29085276781022,
+        "mse": 0.004000326618552208,
+        "auprc": 0.9875263028822635
+      }
+    },
+    "full_seed2": {
+      "n_edges": 84261,
+      "short": {
+        "n": 4009,
+        "pearson": 0.24136778712272644,
+        "spearman": 0.24274873187932167,
+        "mse": 0.0022981290239840746,
+        "auprc": 0.9487766256003017,
+        "positive_rate": 0.9366425542529309
+      },
+      "medium": {
+        "n": 20764,
+        "pearson": 0.21059319376945496,
+        "spearman": 0.22010588266459036,
+        "mse": 0.003168042516335845,
+        "auprc": 0.9841283570247623,
+        "positive_rate": 0.9783760354459642
+      },
+      "long": {
+        "n": 59488,
+        "pearson": 0.1396833211183548,
+        "spearman": 0.14228477393387032,
+        "mse": 0.004654598888009787,
+        "auprc": 0.9885677444914811,
+        "positive_rate": 0.9890398063474987
+      },
+      "overall": {
+        "pearson": 0.25865375995635986,
+        "spearman": 0.2643520828122928,
+        "mse": 0.004176157992333174,
+        "auprc": 0.9878740466761391
+      }
+    },
+    "full_seed3": {
+      "n_edges": 84261,
+      "short": {
+        "n": 4009,
+        "pearson": 0.28416863083839417,
+        "spearman": 0.2864481505454992,
+        "mse": 0.0021472591906785965,
+        "auprc": 0.9528530904035399,
+        "positive_rate": 0.9366425542529309
+      },
+      "medium": {
+        "n": 20764,
+        "pearson": 0.20050746202468872,
+        "spearman": 0.21093369513805887,
+        "mse": 0.0031679559033364058,
+        "auprc": 0.98303716218613,
+        "positive_rate": 0.9783760354459642
+      },
+      "long": {
+        "n": 59488,
+        "pearson": 0.15472225844860077,
+        "spearman": 0.1563816304420501,
+        "mse": 0.004581358749419451,
+        "auprc": 0.9883598708253564,
+        "positive_rate": 0.9890398063474987
+      },
+      "overall": {
+        "pearson": 0.2709977328777313,
+        "spearman": 0.27560596797160786,
+        "mse": 0.004117251373827457,
+        "auprc": 0.9876294276004602
+      }
+    },
+    "b0_dna_only_seed1": {
+      "n_edges": 84261,
+      "short": {
+        "n": 4009,
+        "pearson": 0.25783124566078186,
+        "spearman": 0.2652134966845898,
+        "mse": 0.0022566094994544983,
+        "auprc": 0.9509167733991678,
+        "positive_rate": 0.9366425542529309
+      },
+      "medium": {
+        "n": 20764,
+        "pearson": 0.23010583221912384,
+        "spearman": 0.2382931434250731,
+        "mse": 0.003052400192245841,
+        "auprc": 0.9820325087172549,
+        "positive_rate": 0.9783760354459642
+      },
+      "long": {
+        "n": 59488,
+        "pearson": 0.12982982397079468,
+        "spearman": 0.13999371235507826,
+        "mse": 0.004531682934612036,
+        "auprc": 0.9881446228399454,
+        "positive_rate": 0.9890398063474987
+      },
+      "overall": {
+        "pearson": 0.26319634914398193,
+        "spearman": 0.2707957873382477,
+        "mse": 0.004058907274156809,
+        "auprc": 0.9871827204280476
+      }
+    },
+    "b0_dna_only_seed2": {
+      "n_edges": 84261,
+      "short": {
+        "n": 4009,
+        "pearson": 0.2809939384460449,
+        "spearman": 0.2756563387476957,
+        "mse": 0.0020660816226154566,
+        "auprc": 0.9548662893765276,
+        "positive_rate": 0.9366425542529309
+      },
+      "medium": {
+        "n": 20764,
+        "pearson": 0.23463931679725647,
+        "spearman": 0.2357980902158772,
+        "mse": 0.002971026813611388,
+        "auprc": 0.9827535946440418,
+        "positive_rate": 0.9783760354459642
+      },
+      "long": {
+        "n": 59488,
+        "pearson": 0.11203604191541672,
+        "spearman": 0.11926618750753164,
+        "mse": 0.004458388779312372,
+        "auprc": 0.9882792784292985,
+        "positive_rate": 0.9890398063474987
+      },
+      "overall": {
+        "pearson": 0.2701178789138794,
+        "spearman": 0.2696028184914697,
+        "mse": 0.003978043794631958,
+        "auprc": 0.9876667619069802
+      }
+    },
+    "b0_dna_only_seed3": {
+      "n_edges": 84261,
+      "short": {
+        "n": 4009,
+        "pearson": 0.2721327543258667,
+        "spearman": 0.27342931977199764,
+        "mse": 0.0021664600353688,
+        "auprc": 0.9560084527647988,
+        "positive_rate": 0.9366425542529309
+      },
+      "medium": {
+        "n": 20764,
+        "pearson": 0.23125621676445007,
+        "spearman": 0.23392141373714087,
+        "mse": 0.003060830757021904,
+        "auprc": 0.9832286802648477,
+        "positive_rate": 0.9783760354459642
+      },
+      "long": {
+        "n": 59488,
+        "pearson": 0.12389501184225082,
+        "spearman": 0.13686738557730227,
+        "mse": 0.0045576454140245914,
+        "auprc": 0.9880068392587876,
+        "positive_rate": 0.9890398063474987
+      },
+      "overall": {
+        "pearson": 0.2620599567890167,
+        "spearman": 0.2713868611793013,
+        "mse": 0.004075024276971817,
+        "auprc": 0.9874464648469696
+      }
+    },
+    "caduceus": {
+      "n_edges": 84261,
+      "short": {
+        "n": 4009,
+        "pearson": 0.33802109956741333,
+        "spearman": 0.3268127589698307,
+        "mse": 0.0019383039325475693,
+        "auprc": 0.9603499469131415,
+        "positive_rate": 0.9366425542529309
+      },
+      "medium": {
+        "n": 20764,
+        "pearson": 0.2802009880542755,
+        "spearman": 0.28423332801114193,
+        "mse": 0.0028240596875548363,
+        "auprc": 0.9854330709260312,
+        "positive_rate": 0.9783760354459642
+      },
+      "long": {
+        "n": 59488,
+        "pearson": 0.18081192672252655,
+        "spearman": 0.1839099055743063,
+        "mse": 0.004166973289102316,
+        "auprc": 0.9889083035832068,
+        "positive_rate": 0.9890398063474987
+      },
+      "overall": {
+        "pearson": 0.32602715492248535,
+        "spearman": 0.32123656611361856,
+        "mse": 0.0037300093099474907,
+        "auprc": 0.9886441285485964
+      }
+    },
+    "evo2hic": {
+      "n_edges": 84261,
+      "short": {
+        "n": 4009,
+        "pearson": 0.17912393808364868,
+        "spearman": 0.18782617464967863,
+        "mse": 0.0022425842471420765,
+        "auprc": 0.9535763245309201,
+        "positive_rate": 0.9366425542529309
+      },
+      "medium": {
+        "n": 20764,
+        "pearson": 0.18340878188610077,
+        "spearman": 0.1847958065786197,
+        "mse": 0.003045499324798584,
+        "auprc": 0.9844113809670998,
+        "positive_rate": 0.9783760354459642
+      },
+      "long": {
+        "n": 59488,
+        "pearson": 0.11228310316801071,
+        "spearman": 0.11956469396752162,
+        "mse": 0.004396054893732071,
+        "auprc": 0.9894239255224234,
+        "positive_rate": 0.9890398063474987
+      },
+      "overall": {
+        "pearson": 0.26617342233657837,
+        "spearman": 0.2661418247220239,
+        "mse": 0.003960785456001759,
+        "auprc": 0.9889175855285365
+      }
+    },
+    "distance": {
+      "n_edges": 84261,
+      "short": {
+        "n": 4009,
+        "pearson": 0.11617881804704666,
+        "spearman": 0.12213554322163786,
+        "mse": 0.002080512000247836,
+        "auprc": 0.939269683178749,
+        "positive_rate": 0.9366425542529309
+      },
+      "medium": {
+        "n": 20764,
+        "pearson": 0.18843494355678558,
+        "spearman": 0.18111088962034808,
+        "mse": 0.0029456852935254574,
+        "auprc": 0.9845418218296509,
+        "positive_rate": 0.9783760354459642
+      },
+      "long": {
+        "n": 59488,
+        "pearson": 0.11943124979734421,
+        "spearman": 0.12222419165143818,
+        "mse": 0.0042530144564807415,
+        "auprc": 0.9859025594706048,
+        "positive_rate": 0.9890398063474987
+      },
+      "overall": {
+        "pearson": 0.29600897431373596,
+        "spearman": 0.28092758868125456,
+        "mse": 0.003827492007985711,
+        "auprc": 0.9864336659832782
+      }
+    }
+  },
+  "embedding": {
+    "full_seed1": {
+      "split": "val",
+      "n_samples": 406,
+      "dim": 256,
+      "kind": "chromgraphfm",
+      "run": "full_seed1",
+      "arm": "full",
+      "seed": 1,
+      "step": 20000,
+      "checkpoint_sha256": "dd81a0853e739bb2556d7123fc2f94f5273efcc56838a61d2b39419a270cf67f",
+      "n_parameters": 7287825,
+      "setting": "hic_free + neutral local strengths (DNA only)",
+      "seconds": 70.5
+    },
+    "full_seed2": {
+      "split": "val",
+      "n_samples": 406,
+      "dim": 256,
+      "kind": "chromgraphfm",
+      "run": "full_seed2",
+      "arm": "full",
+      "seed": 2,
+      "step": 20000,
+      "checkpoint_sha256": "2a57db7641c7a269383924c8739f82a6a710bbb93aa1d6138c0694ed7a2e1667",
+      "n_parameters": 7287825,
+      "setting": "hic_free + neutral local strengths (DNA only)",
+      "seconds": 70.3
+    },
+    "full_seed3": {
+      "split": "val",
+      "n_samples": 406,
+      "dim": 256,
+      "kind": "chromgraphfm",
+      "run": "full_seed3",
+      "arm": "full",
+      "seed": 3,
+      "step": 20000,
+      "checkpoint_sha256": "29504881d9bffcf48701f59083ae12b21084c258f0f33592fa7c3398316dc61b",
+      "n_parameters": 7287825,
+      "setting": "hic_free + neutral local strengths (DNA only)",
+      "seconds": 70.3
+    },
+    "b0_dna_only_seed1": {
+      "split": "val",
+      "n_samples": 406,
+      "dim": 256,
+      "kind": "chromgraphfm",
+      "run": "b0_dna_only_seed1",
+      "arm": "b0_dna_only",
+      "seed": 1,
+      "step": 20000,
+      "checkpoint_sha256": "b7955d879b28ef7cdd61c84e5ba4cf7ee9740486714b41f9267ed2ef1c0fe480",
+      "n_parameters": 7287825,
+      "setting": "hic_free + neutral local strengths (DNA only)",
+      "seconds": 70.5
+    },
+    "b0_dna_only_seed2": {
+      "split": "val",
+      "n_samples": 406,
+      "dim": 256,
+      "kind": "chromgraphfm",
+      "run": "b0_dna_only_seed2",
+      "arm": "b0_dna_only",
+      "seed": 2,
+      "step": 20000,
+      "checkpoint_sha256": "80d1a89df285b5bf583ca5bea6306263caca63a0aaaa9f715d5807e5f1a6c68a",
+      "n_parameters": 7287825,
+      "setting": "hic_free + neutral local strengths (DNA only)",
+      "seconds": 70.4
+    },
+    "b0_dna_only_seed3": {
+      "split": "val",
+      "n_samples": 406,
+      "dim": 256,
+      "kind": "chromgraphfm",
+      "run": "b0_dna_only_seed3",
+      "arm": "b0_dna_only",
+      "seed": 3,
+      "step": 20000,
+      "checkpoint_sha256": "b51a6b7c9c0b16f2b81cf57a0b78db00c344480c3f62ff61e14e3b93875e9a52",
+      "n_parameters": 7287825,
+      "setting": "hic_free + neutral local strengths (DNA only)",
+      "seconds": 70.4
+    },
+    "caduceus": {
+      "split": "val",
+      "n_samples": 406,
+      "dim": 256,
+      "kind": "caduceus",
+      "python": "/home/jupyter-238w1a5447/.venvs/caduceus/bin/python",
+      "setting": "last hidden state, RC-invariant, 130 kb chunks, window mean",
+      "model": "kuleshov-group/caduceus-ps_seqlen-131k_d_model-256_n_layer-16",
+      "revision": "d89eeb853136ea64da7feb3d0c8e909771b17ae6",
+      "n_parameters": 7725312,
+      "chunk_windows": 26,
+      "stride_windows": 13,
+      "dtype": "float32",
+      "torch": "2.5.1+cu124",
+      "mamba_ssm": "2.2.6.post3",
+      "seconds": 1257.0,
+      "gpu_seconds": 2496.0,
+      "gpus": [
+        "0",
+        "1"
+      ]
+    },
+    "evo2hic": {
+      "split": "val",
+      "n_samples": 406,
+      "dim": 128,
+      "kind": "evo2hic",
+      "checkpoint": "data/external/evo2hic/checkpoints/pretrained_weights/model.pt",
+      "checkpoint_sha256": "25798c64a9cbc6a7d8a81bad908fefecbbe9b5d9b6203f1dc98b33e5a47e756f",
+      "n_parameters": 3338880,
+      "encoder_version": "v1",
+      "setting": "DNA encoder, 2 kb -> 5 kb overlap mean, mappability = 1",
+      "seconds": 17.0
+    },
+    "distance": {
+      "split": "val",
+      "n_samples": 406,
+      "dim": 1,
+      "kind": "distance",
+      "n_parameters": 0,
+      "setting": "separation only",
+      "seconds": 0.5
+    }
+  },
+  "reproduction_check": {
+    "run": "full_seed1",
+    "reference_long_r": 0.1933331936597824,
+    "harness_long_r": 0.19333331286907196,
+    "abs_diff": 1.1920928955078125e-07,
+    "status": "ok"
+  }
+}

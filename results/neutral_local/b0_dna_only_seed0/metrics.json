@@ -1,0 +1,45 @@
+{
+  "run": "b0_dna_only_seed0",
+  "arm": "b0_dna_only",
+  "seed": 0,
+  "step": 20000,
+  "cell_lines": [
+    "GM12878"
+  ],
+  "settings": {
+    "val/hic_free": {
+      "n_edges": 84261,
+      "short": {
+        "n": 4009,
+        "pearson": -0.05053131282329559,
+        "spearman": -0.04248702455254494,
+        "mse": 0.006234937813133001,
+        "auprc": 0.926765659684178,
+        "positive_rate": 0.9366425542529309
+      },
+      "medium": {
+        "n": 20764,
+        "pearson": 0.031136540696024895,
+        "spearman": 0.02817113243558084,
+        "mse": 0.012270350009202957,
+        "auprc": 0.9766302428615459,
+        "positive_rate": 0.9783760354459642
+      },
+      "long": {
+        "n": 59488,
+        "pearson": -0.019673816859722137,
+        "spearman": -0.020623508073102877,
+        "mse": 0.020765557885169983,
+        "auprc": 0.9872610072669467,
+        "positive_rate": 0.9890398063474987
+      },
+      "overall": {
+        "pearson": -0.09316426515579224,
+        "spearman": -0.09904250513936273,
+        "mse": 0.01798078417778015,
+        "auprc": 0.9783339567635272
+      }
+    }
+  },
+  "note": "hic_free is the headline setting: every arm runs on sequence alone, so the only difference between them is what shaped their weights during pretraining. with_hic is an upper bound measured with privileged input and must not be compared against a sequence-only baseline."
+}

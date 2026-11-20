@@ -1,0 +1,24 @@
+{
+  "name": "baseline_random_k562",
+  "neutral_local": false,
+  "n_train": 398847,
+  "n_val": 51439,
+  "metrics": {
+    "k562_insulation": {
+      "n_val": 51060,
+      "metric": "pearson",
+      "value": 0.45748104744954987
+    },
+    "k562_compartment": {
+      "n_val": 51432,
+      "metric": "pearson",
+      "value": 0.7295544757734197
+    },
+    "k562_boundary": {
+      "n_val": 51060,
+      "metric": "auprc",
+      "value": 0.08492166821642382,
+      "positive_rate": 0.04737563803792
+    }
+  }
+}

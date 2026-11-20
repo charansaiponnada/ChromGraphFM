@@ -1,0 +1,19 @@
+{
+  "name": "full_seed2_neutral_indep",
+  "neutral_local": true,
+  "n_train": 398847,
+  "n_val": 51439,
+  "metrics": {
+    "repli_timing": {
+      "n_val": 51439,
+      "metric": "pearson",
+      "value": 0.707532578467539
+    },
+    "chiapet_anchor": {
+      "n_val": 51439,
+      "metric": "auprc",
+      "value": 0.06571086369592036,
+      "positive_rate": 0.03190186619758606
+    }
+  }
+}

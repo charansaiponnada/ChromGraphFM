@@ -1,0 +1,24 @@
+{
+  "name": "baseline_evo2hic",
+  "neutral_local": false,
+  "n_train": 398847,
+  "n_val": 51439,
+  "metrics": {
+    "k562_insulation": {
+      "n_val": 51060,
+      "metric": "pearson",
+      "value": 0.46845904771360136
+    },
+    "k562_compartment": {
+      "n_val": 51432,
+      "metric": "pearson",
+      "value": 0.7497251229242802
+    },
+    "k562_boundary": {
+      "n_val": 51060,
+      "metric": "auprc",
+      "value": 0.09122638662957011,
+      "positive_rate": 0.04737563803792
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "run": "b5_contrastive_only_seed0",
+  "arm": "b5_contrastive_only",
+  "seed": 0,
+  "step": 20000,
+  "cell_lines": [
+    "GM12878"
+  ],
+  "settings": {
+    "val/hic_free": {
+      "n_edges": 84261,
+      "short": {
+        "n": 4009,
+        "pearson": 0.13417696952819824,
+        "spearman": 0.12127505249613772,
+        "mse": 0.009124875999987125,
+        "auprc": 0.9353095340972732,
+        "positive_rate": 0.9366425542529309
+      },
+      "medium": {
+        "n": 20764,
+        "pearson": 0.09233255684375763,
+        "spearman": 0.08663117204263927,
+        "mse": 0.016266703605651855,
+        "auprc": 0.9773336796506598,
+        "positive_rate": 0.9783760354459642
+      },
+      "long": {
+        "n": 59488,
+        "pearson": 0.01752023585140705,
+        "spearman": 0.01312737235516848,
+        "mse": 0.02630677819252014,
+        "auprc": 0.9890786657742218,
+        "positive_rate": 0.9890398063474987
+      },
+      "overall": {
+        "pearson": 0.010297199711203575,
+        "spearman": 0.008091956173255846,
+        "mse": 0.02301516756415367,
+        "auprc": 0.9826254728370077
+      }
+    }
+  },
+  "note": "hic_free is the headline setting: every arm runs on sequence alone, so the only difference between them is what shaped their weights during pretraining. with_hic is an upper bound measured with privileged input and must not be compared against a sequence-only baseline."
+}

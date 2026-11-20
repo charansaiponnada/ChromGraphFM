@@ -1,0 +1,43 @@
+{
+  "rule": "docs/preregistration_window_probes.md",
+  "ci": 0.975,
+  "n_boot": 10000,
+  "neutral_local": true,
+  "tasks": {
+    "repli_timing": {
+      "full>evo2hic": {
+        "diff": 0.014556467533111572,
+        "ci": [
+          -0.0018479645252227775,
+          0.03081720247864723
+        ],
+        "per_seed": [
+          0.010113835334777832,
+          0.01791590452194214,
+          0.015639662742614746
+        ],
+        "seeds_ahead": "3/3",
+        "pass": false
+      },
+      "claim_W": false
+    },
+    "chiapet_anchor": {
+      "full>evo2hic": {
+        "diff": -0.001944061979507523,
+        "ci": [
+          -0.006608164458320037,
+          0.0025145793258655098
+        ],
+        "per_seed": [
+          -0.0026697230047614123,
+          -0.0011939389427719077,
+          -0.001968523990989249
+        ],
+        "seeds_ahead": "0/3",
+        "pass": false
+      },
+      "claim_W": false
+    }
+  },
+  "claim_W": []
+}

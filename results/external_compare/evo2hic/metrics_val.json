@@ -1,0 +1,58 @@
+{
+  "model": "evo2hic",
+  "split": "val",
+  "dim": 128,
+  "embedding": {
+    "split": "val",
+    "n_samples": 406,
+    "dim": 128,
+    "kind": "evo2hic",
+    "checkpoint": "data/external/evo2hic/checkpoints/pretrained_weights/model.pt",
+    "checkpoint_sha256": "25798c64a9cbc6a7d8a81bad908fefecbbe9b5d9b6203f1dc98b33e5a47e756f",
+    "n_parameters": 3338880,
+    "encoder_version": "v1",
+    "setting": "DNA encoder, 2 kb -> 5 kb overlap mean, mappability = 1",
+    "seconds": 17.0
+  },
+  "probe": {
+    "train_pairs": 311135,
+    "train_samples": 1500,
+    "seed": 1234,
+    "target": "log_oe",
+    "standardize": true,
+    "fit_seconds": 3.9
+  },
+  "metrics": {
+    "n_edges": 84261,
+    "short": {
+      "n": 4009,
+      "pearson": 0.17912393808364868,
+      "spearman": 0.18782617464967863,
+      "mse": 0.0022425842471420765,
+      "auprc": 0.9535763245309201,
+      "positive_rate": 0.9366425542529309
+    },
+    "medium": {
+      "n": 20764,
+      "pearson": 0.18340878188610077,
+      "spearman": 0.1847958065786197,
+      "mse": 0.003045499324798584,
+      "auprc": 0.9844113809670998,
+      "positive_rate": 0.9783760354459642
+    },
+    "long": {
+      "n": 59488,
+      "pearson": 0.11228310316801071,
+      "spearman": 0.11956469396752162,
+      "mse": 0.004396054893732071,
+      "auprc": 0.9894239255224234,
+      "positive_rate": 0.9890398063474987
+    },
+    "overall": {
+      "pearson": 0.26617342233657837,
+      "spearman": 0.2661418247220239,
+      "mse": 0.003960785456001759,
+      "auprc": 0.9889175855285365
+    }
+  }
+}

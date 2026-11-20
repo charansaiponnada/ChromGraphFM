@@ -1,0 +1,420 @@
+{
+  "split": "val",
+  "setting": "ChromGraphFM DNA-only (Hi-C-free, neutral local)",
+  "rule": "docs/preregistration_external_contact.md, Section 9",
+  "tasks": {
+    "insulation": {
+      "status": "incomplete",
+      "beats": [
+        "evo2hic"
+      ],
+      "does_not_beat": [],
+      "missing": [
+        "caduceus",
+        "hyenadna",
+        "hyenadna_ctx",
+        "nt",
+        "nt_ctx"
+      ],
+      "detail": {
+        "evo2hic": {
+          "diff": 0.056132753690083824,
+          "ci": [
+            0.0202614774306615,
+            0.09404000180462997
+          ],
+          "per_seed": [
+            0.05951419472694397,
+            0.05531767010688782,
+            0.05356639623641968
+          ],
+          "seeds_ahead": "3/3",
+          "pass": true
+        }
+      }
+    },
+    "compartment": {
+      "status": "incomplete",
+      "beats": [
+        "evo2hic"
+      ],
+      "does_not_beat": [],
+      "missing": [
+        "caduceus",
+        "hyenadna",
+        "hyenadna_ctx",
+        "nt",
+        "nt_ctx"
+      ],
+      "detail": {
+        "evo2hic": {
+          "diff": 0.04542909065882365,
+          "ci": [
+            0.025651834408442153,
+            0.06282210002342861
+          ],
+          "per_seed": [
+            0.04350250959396362,
+            0.04576998949050903,
+            0.04701477289199829
+          ],
+          "seeds_ahead": "3/3",
+          "pass": true
+        }
+      }
+    },
+    "boundary": {
+      "status": "incomplete",
+      "beats": [
+        "evo2hic"
+      ],
+      "does_not_beat": [],
+      "missing": [
+        "caduceus",
+        "hyenadna",
+        "hyenadna_ctx",
+        "nt",
+        "nt_ctx"
+      ],
+      "detail": {
+        "evo2hic": {
+          "diff": 0.01901313327499556,
+          "ci": [
+            0.0048029822307912905,
+            0.03419726552654851
+          ],
+          "per_seed": [
+            0.017207010909864845,
+            0.021285132722201033,
+            0.018547256192920802
+          ],
+          "seeds_ahead": "3/3",
+          "pass": true
+        }
+      }
+    },
+    "h3k27ac": {
+      "status": "incomplete",
+      "beats": [
+        "evo2hic"
+      ],
+      "does_not_beat": [],
+      "missing": [
+        "caduceus",
+        "hyenadna",
+        "hyenadna_ctx",
+        "nt",
+        "nt_ctx"
+      ],
+      "detail": {
+        "evo2hic": {
+          "diff": 0.023674105914892458,
+          "ci": [
+            0.0026812923998493212,
+            0.04385472853086981
+          ],
+          "per_seed": [
+            0.014228043456289419,
+            0.03152139914875729,
+            0.02527287513963067
+          ],
+          "seeds_ahead": "3/3",
+          "pass": true
+        }
+      }
+    },
+    "h3k4me3": {
+      "status": "incomplete",
+      "beats": [],
+      "does_not_beat": [
+        "evo2hic"
+      ],
+      "missing": [
+        "caduceus",
+        "hyenadna",
+        "hyenadna_ctx",
+        "nt",
+        "nt_ctx"
+      ],
+      "detail": {
+        "evo2hic": {
+          "diff": 0.005339525914921132,
+          "ci": [
+            -0.01487540624846401,
+            0.02585811220045624
+          ],
+          "per_seed": [
+            -0.005203163878205297,
+            0.01672268075838146,
+            0.004499060864587234
+          ],
+          "seeds_ahead": "2/3",
+          "pass": false
+        }
+      }
+    },
+    "h3k27me3": {
+      "status": "incomplete",
+      "beats": [],
+      "does_not_beat": [
+        "evo2hic"
+      ],
+      "missing": [
+        "caduceus",
+        "hyenadna",
+        "hyenadna_ctx",
+        "nt",
+        "nt_ctx"
+      ],
+      "detail": {
+        "evo2hic": {
+          "diff": 0.012644575076968293,
+          "ci": [
+            -0.013139623488258883,
+            0.03865273861618894
+          ],
+          "per_seed": [
+            0.0015451292889013257,
+            0.01914732553551074,
+            0.017241270406492815
+          ],
+          "seeds_ahead": "3/3",
+          "pass": false
+        }
+      }
+    },
+    "ctcf": {
+      "status": "incomplete",
+      "beats": [],
+      "does_not_beat": [
+        "evo2hic"
+      ],
+      "missing": [
+        "caduceus",
+        "hyenadna",
+        "hyenadna_ctx",
+        "nt",
+        "nt_ctx"
+      ],
+      "detail": {
+        "evo2hic": {
+          "diff": -0.003286306476638884,
+          "ci": [
+            -0.012460074004763119,
+            0.005748286413320643
+          ],
+          "per_seed": [
+            -0.004515201874903507,
+            -0.0044982754083884025,
+            -0.0008454421466247419
+          ],
+          "seeds_ahead": "0/3",
+          "pass": false
+        }
+      }
+    },
+    "dnase": {
+      "status": "incomplete",
+      "beats": [],
+      "does_not_beat": [
+        "evo2hic"
+      ],
+      "missing": [
+        "caduceus",
+        "hyenadna",
+        "hyenadna_ctx",
+        "nt",
+        "nt_ctx"
+      ],
+      "detail": {
+        "evo2hic": {
+          "diff": 0.0005425601487427286,
+          "ci": [
+            -0.012419085537996085,
+            0.013592593760009309
+          ],
+          "per_seed": [
+            -0.002556913235388092,
+            0.0032577088057038073,
+            0.0009268848759124704
+          ],
+          "seeds_ahead": "2/3",
+          "pass": false
+        }
+      }
+    },
+    "expression": {
+      "status": "incomplete",
+      "beats": [
+        "evo2hic"
+      ],
+      "does_not_beat": [],
+      "missing": [
+        "caduceus",
+        "hyenadna",
+        "hyenadna_ctx",
+        "nt",
+        "nt_ctx"
+      ],
+      "detail": {
+        "evo2hic": {
+          "diff": 0.04160956541697184,
+          "ci": [
+            0.020268775026003504,
+            0.06364111751317983
+          ],
+          "per_seed": [
+            0.026495516300201416,
+            0.05264294147491455,
+            0.04569023847579956
+          ],
+          "seeds_ahead": "3/3",
+          "pass": true
+        }
+      }
+    },
+    "k562_insulation": {
+      "status": "incomplete",
+      "beats": [],
+      "does_not_beat": [
+        "evo2hic"
+      ],
+      "missing": [
+        "caduceus",
+        "hyenadna",
+        "hyenadna_ctx",
+        "nt",
+        "nt_ctx"
+      ],
+      "detail": {
+        "evo2hic": {
+          "diff": -0.0011787215868632,
+          "ci": [
+            -0.020433036486307767,
+            0.01771372755368553
+          ],
+          "per_seed": [
+            -0.0031059980392456055,
+            0.0001589655876159668,
+            -0.0005891323089599609
+          ],
+          "seeds_ahead": "1/3",
+          "pass": false
+        }
+      }
+    },
+    "k562_compartment": {
+      "status": "incomplete",
+      "beats": [
+        "evo2hic"
+      ],
+      "does_not_beat": [],
+      "missing": [
+        "caduceus",
+        "hyenadna",
+        "hyenadna_ctx",
+        "nt",
+        "nt_ctx"
+      ],
+      "detail": {
+        "evo2hic": {
+          "diff": 0.047165135542551674,
+          "ci": [
+            0.03407140274842581,
+            0.060182544589042694
+          ],
+          "per_seed": [
+            0.043847084045410156,
+            0.04862844944000244,
+            0.04901987314224243
+          ],
+          "seeds_ahead": "3/3",
+          "pass": true
+        }
+      }
+    },
+    "k562_boundary": {
+      "status": "incomplete",
+      "beats": [
+        "evo2hic"
+      ],
+      "does_not_beat": [],
+      "missing": [
+        "caduceus",
+        "hyenadna",
+        "hyenadna_ctx",
+        "nt",
+        "nt_ctx"
+      ],
+      "detail": {
+        "evo2hic": {
+          "diff": 0.012795041827579434,
+          "ci": [
+            0.004011648638704149,
+            0.021806439082251817
+          ],
+          "per_seed": [
+            0.010784937502395689,
+            0.016010838536104743,
+            0.011589349444237868
+          ],
+          "seeds_ahead": "3/3",
+          "pass": true
+        }
+      }
+    },
+    "repli_timing": {
+      "status": "incomplete",
+      "beats": [],
+      "does_not_beat": [
+        "evo2hic"
+      ],
+      "missing": [
+        "caduceus"
+      ],
+      "detail": {
+        "evo2hic": {
+          "diff": 0.014556467533111572,
+          "ci": [
+            -0.0018479645252227775,
+            0.03081720247864723
+          ],
+          "per_seed": [
+            0.010113835334777832,
+            0.01791590452194214,
+            0.015639662742614746
+          ],
+          "seeds_ahead": "3/3",
+          "pass": false
+        }
+      }
+    },
+    "chiapet_anchor": {
+      "status": "incomplete",
+      "beats": [],
+      "does_not_beat": [
+        "evo2hic"
+      ],
+      "missing": [
+        "caduceus"
+      ],
+      "detail": {
+        "evo2hic": {
+          "diff": -0.001944061979507523,
+          "ci": [
+            -0.006608164458320037,
+            0.0025145793258655098
+          ],
+          "per_seed": [
+            -0.0026697230047614123,
+            -0.0011939389427719077,
+            -0.001968523990989249
+          ],
+          "seeds_ahead": "0/3",
+          "pass": false
+        }
+      }
+    }
+  },
+  "best_on": []
+}
