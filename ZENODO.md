@@ -7,7 +7,7 @@ This file gives the procedure to archive the code, the result files and the trai
 | Part | Where it is | Size |
 |---|---|---|
 | Code, configurations, tests, data manifest, result files, decision rules | This repository | Approximately 13 MB |
-| The 21 trained checkpoints (`checkpoint.pt`) | The GPU server, in `results/<run>/` | Approximately 30 MB each (7.3 M parameters) |
+| The 21 trained checkpoints (`checkpoint.pt`) | The GPU server, in `results/<run>/` | Approximately 90 MB each (model weights and optimiser state); approximately 2 GB for all 21 |
 
 The checkpoints are not in git. You must take them from the GPU server.
 
