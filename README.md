@@ -26,6 +26,7 @@ The decision rules were written before the results were calculated. The rules ar
 | `results/` | The metrics, the run settings and the decision files for each trained model |
 | `docs/` | The pre-registered decision rules and a numerical check of the mathematics |
 | `docs/USER_GUIDE.md` | The step-by-step procedures |
+| `ZENODO.md` | The procedure to archive the code, the results and the checkpoints on Zenodo |
 
 The trained model weights (checkpoints) are not in this repository. They are too large for git.
 
