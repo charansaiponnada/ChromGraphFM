@@ -4,7 +4,7 @@ ChromGraphFM is a DNA encoder. It makes one vector for each 5 kb window of DNA.
 
 During pretraining, measured Hi-C contacts control the attention between windows. After pretraining, the encoder runs without Hi-C.
 
-This repository contains the code, the configuration files, the result files and the pre-registered decision rules for the study. The study is described in a manuscript that is submitted to the journal *Computers in Biology and Medicine*.
+This repository contains the code, the configuration files, the result files and the pre-registered decision rules for the study. The study is described in a manuscript that is submitted to the journal *Computational Biology and Chemistry*.
 
 ## The question that the study tests
 
@@ -96,7 +96,7 @@ The validation chromosomes make each decision. The test chromosomes are read one
 
 If you use this code, cite the manuscript:
 
-> C.S. Ponnada, D. Kothapalli, K. Goparaju, S. Pedapudi. ChromGraphFM: contact-biased attention pretraining improves Hi-C-free DNA representations of insulation and A/B compartments. Manuscript submitted to *Computers in Biology and Medicine*, 2026.
+> C.S. Ponnada, D. Kothapalli, K. Goparaju, S. Pedapudi. ChromGraphFM: contact-biased attention pretraining improves Hi-C-free DNA representations of insulation and A/B compartments. Manuscript submitted to *Computational Biology and Chemistry*, 2026.
 
 ## Contact
 
